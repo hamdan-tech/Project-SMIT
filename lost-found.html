@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lost & Found</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#6FCF97;
+  --secondary:#56C1C7;
+  --bg:#F9F7F3;
+  --text:#2E2E2E;
+  --muted:#7A7A7A;
+  --white:#FFFFFF;
+  --radius:16px;
+  --shadow:0 8px 20px rgba(0,0,0,0.06);
+  --max-width:1200px;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Inter,sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAV */
+nav{
+  background:var(--white);
+  box-shadow:var(--shadow);
+  padding:16px 24px;
+}
+
+.nav-inner{
+  max-width:var(--max-width);
+  margin:auto;
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.nav-link{
+  text-decoration:none;
+  font-size:14px;
+  padding:8px 14px;
+  border-radius:999px;
+  color:var(--muted);
+  font-weight:500;
+}
+
+.nav-link.active{
+  background:var(--primary);
+  color:#fff;
+}
+
+/* PAGE */
+.page{
+  max-width:var(--max-width);
+  margin:40px auto;
+  padding:0 20px;
+}
+
+h2{
+  font-size:32px;
+  margin-bottom:24px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+/* CARD */
+.card{
+  background:#fff;
+  border-radius:var(--radius);
+  padding:20px;
+  box-shadow:var(--shadow);
+  transition:.2s;
+}
+
+.card:hover{
+  transform:translateY(-3px);
+}
+
+.title{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:6px;
+}
+
+.status{
+  display:inline-block;
+  font-size:12px;
+  padding:5px 10px;
+  border-radius:999px;
+  margin-top:10px;
+}
+
+.lost{
+  background:#FFE5E5;
+  color:#D64545;
+}
+
+.found{
+  background:#E6F7ED;
+  color:#2F8F5B;
+}
+
+/* BUTTON */
+.btn{
+  margin-top:12px;
+  padding:10px 14px;
+  border:none;
+  border-radius:12px;
+  background:var(--primary);
+  color:#fff;
+  cursor:pointer;
+  font-weight:500;
+}
+
+/* UPLOAD CARD */
+.upload{
+  border:2px dashed #ccc;
+  background:transparent;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  color:var(--muted);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-link" href="index.html">Feed</a>
+    <a class="nav-link" href="library.html">Library</a>
+    <a class="nav-link" href="market.html">Market</a>
+    <a class="nav-link" href="skills.html">Skills</a>
+    <a class="nav-link" href="map.html">Map</a>
+    <a class="nav-link active" href="lost-found.html">Lost & Found</a>
+    <a class="nav-link" href="carpool.html">Carpool</a>
+    <a class="nav-link" href="polls.html">Polls</a>
+    <a class="nav-link" href="safety.html">Safety</a>
+  </div>
+</nav>
+
+<!-- PAGE -->
+<section class="page">
+
+<h2>Lost & Found</h2>
+
+<div class="grid">
+
+  <!-- LOST ITEM -->
+  <div class="card">
+    <div class="title">Black Wallet</div>
+    <p>Lost near community park</p>
+    <span class="status lost">Lost</span>
+    <button class="btn">Contact Owner</button>
+  </div>
+
+  <!-- FOUND ITEM -->
+  <div class="card">
+    <div class="title">Keys</div>
+    <p>Found outside library</p>
+    <span class="status found">Found</span>
+    <button class="btn">Claim Item</button>
+  </div>
+
+  <!-- UPLOAD -->
+  <div class="card upload">
+    <div class="title">Upload Item</div>
+    <p>Report lost or found item</p>
+    <button class="btn">Upload</button>
+  </div>
+
+</div>
+
+</section>
+
+</body>
+</html>

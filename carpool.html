@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carpool</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#6FCF97;
+  --secondary:#56C1C7;
+  --bg:#F9F7F3;
+  --text:#2E2E2E;
+  --muted:#7A7A7A;
+  --white:#FFFFFF;
+  --radius:16px;
+  --shadow:0 8px 20px rgba(0,0,0,0.06);
+  --max-width:1200px;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Inter,sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAVBAR */
+nav{
+  background:#fff;
+  box-shadow:var(--shadow);
+  padding:16px 24px;
+}
+
+.nav-inner{
+  max-width:var(--max-width);
+  margin:auto;
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.nav-link{
+  text-decoration:none;
+  font-size:14px;
+  padding:8px 14px;
+  border-radius:999px;
+  color:var(--muted);
+  font-weight:500;
+}
+
+.nav-link.active{
+  background:var(--primary);
+  color:#fff;
+}
+
+/* PAGE */
+.page{
+  max-width:var(--max-width);
+  margin:40px auto;
+  padding:0 20px;
+}
+
+h2{
+  font-size:32px;
+  margin-bottom:24px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+/* CARD */
+.card{
+  background:#fff;
+  border-radius:var(--radius);
+  padding:20px;
+  box-shadow:var(--shadow);
+  transition:.2s;
+}
+
+.card:hover{
+  transform:translateY(-3px);
+}
+
+.route{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:6px;
+}
+
+.info{
+  font-size:14px;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+
+/* BADGE */
+.badge{
+  display:inline-block;
+  font-size:12px;
+  padding:5px 10px;
+  border-radius:999px;
+  margin-top:8px;
+  background:#E6F7ED;
+  color:#2F8F5B;
+}
+
+/* BUTTON */
+.btn{
+  margin-top:12px;
+  padding:10px 14px;
+  border:none;
+  border-radius:12px;
+  background:var(--primary);
+  color:#fff;
+  font-weight:500;
+  cursor:pointer;
+}
+
+/* ADD RIDE CARD */
+.add{
+  border:2px dashed #ccc;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  color:var(--muted);
+  background:transparent;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-link" href="index.html">Feed</a>
+    <a class="nav-link" href="library.html">Library</a>
+    <a class="nav-link" href="market.html">Market</a>
+    <a class="nav-link" href="skills.html">Skills</a>
+    <a class="nav-link" href="map.html">Map</a>
+    <a class="nav-link" href="lost-found.html">Lost & Found</a>
+    <a class="nav-link active" href="carpool.html">Carpool</a>
+    <a class="nav-link" href="polls.html">Polls</a>
+    <a class="nav-link" href="safety.html">Safety</a>
+  </div>
+</nav>
+
+<!-- PAGE -->
+<section class="page">
+
+<h2>Carpool Rides</h2>
+
+<div class="grid">
+
+  <!-- RIDE 1 -->
+  <div class="card">
+    <div class="route">DHA → Saddar</div>
+    <div class="info">8:30 AM • 2 seats available</div>
+    <span class="badge">Available</span>
+    <button class="btn">Join Ride</button>
+  </div>
+
+  <!-- RIDE 2 -->
+  <div class="card">
+    <div class="route">Gulshan → Clifton</div>
+    <div class="info">9:15 AM • 3 seats available</div>
+    <span class="badge">Available</span>
+    <button class="btn">Join Ride</button>
+  </div>
+
+  <!-- RIDE 3 -->
+  <div class="card">
+    <div class="route">North Karachi → City Center</div>
+    <div class="info">7:45 AM • 1 seat available</div>
+    <span class="badge">Available</span>
+    <button class="btn">Join Ride</button>
+  </div>
+
+  <!-- ADD RIDE -->
+  <div class="card add">
+    <div class="route">Offer a Ride</div>
+    <p>Share your route with community</p>
+    <button class="btn">Create Ride</button>
+  </div>
+
+</div>
+
+</section>
+
+</body>
+</html>

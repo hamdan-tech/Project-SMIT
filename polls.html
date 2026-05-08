@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Polls</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#6FCF97;
+  --secondary:#56C1C7;
+  --bg:#F9F7F3;
+  --text:#2E2E2E;
+  --muted:#7A7A7A;
+  --white:#FFFFFF;
+  --radius:16px;
+  --shadow:0 8px 20px rgba(0,0,0,0.06);
+  --max-width:1200px;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Inter,sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAV */
+nav{
+  background:#fff;
+  box-shadow:var(--shadow);
+  padding:16px 24px;
+}
+
+.nav-inner{
+  max-width:var(--max-width);
+  margin:auto;
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.nav-link{
+  text-decoration:none;
+  font-size:14px;
+  padding:8px 14px;
+  border-radius:999px;
+  color:var(--muted);
+}
+
+.nav-link.active{
+  background:var(--primary);
+  color:#fff;
+}
+
+/* PAGE */
+.page{
+  max-width:var(--max-width);
+  margin:40px auto;
+  padding:0 20px;
+}
+
+h2{
+  font-size:32px;
+  margin-bottom:24px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+/* CARD */
+.card{
+  background:#fff;
+  border-radius:var(--radius);
+  padding:22px;
+  box-shadow:var(--shadow);
+}
+
+.question{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:16px;
+}
+
+/* OPTION ROW (YES/NO INLINE) */
+.option-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:12px 0;
+  font-size:14px;
+  color:var(--text);
+}
+
+/* PROGRESS BAR */
+.bar{
+  height:10px;
+  background:#eee;
+  border-radius:999px;
+  overflow:hidden;
+  margin-top:6px;
+}
+
+.fill{
+  height:100%;
+  background:linear-gradient(90deg,var(--primary),var(--secondary));
+}
+
+/* BUTTON */
+.btn{
+  margin-top:16px;
+  padding:10px 14px;
+  border:none;
+  border-radius:12px;
+  background:var(--primary);
+  color:#fff;
+  font-weight:500;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-link" href="index.html">Feed</a>
+    <a class="nav-link" href="library.html">Library</a>
+    <a class="nav-link" href="market.html">Market</a>
+    <a class="nav-link" href="skills.html">Skills</a>
+    <a class="nav-link" href="map.html">Map</a>
+    <a class="nav-link" href="lost-found.html">Lost & Found</a>
+    <a class="nav-link" href="carpool.html">Carpool</a>
+    <a class="nav-link active" href="polls.html">Polls</a>
+    <a class="nav-link" href="safety.html">Safety</a>
+  </div>
+</nav>
+
+<!-- PAGE -->
+<section class="page">
+
+<h2>Community Polls</h2>
+
+<div class="grid">
+
+  <!-- POLL 1 -->
+  <div class="card">
+    <div class="question">Should we add more street lights?</div>
+
+    <div class="option-row">
+      <span>Yes</span>
+      <span>70%</span>
+    </div>
+    <div class="bar"><div class="fill" style="width:70%"></div></div>
+
+    <div class="option-row">
+      <span>No</span>
+      <span>30%</span>
+    </div>
+    <div class="bar"><div class="fill" style="width:30%"></div></div>
+
+    <button class="btn">Vote</button>
+  </div>
+
+  <!-- POLL 2 -->
+  <div class="card">
+    <div class="question">Weekend clean-up activity?</div>
+
+    <div class="option-row">
+      <span>Yes</span>
+      <span>85%</span>
+    </div>
+    <div class="bar"><div class="fill" style="width:85%"></div></div>
+
+    <div class="option-row">
+      <span>No</span>
+      <span>15%</span>
+    </div>
+    <div class="bar"><div class="fill" style="width:15%"></div></div>
+
+    <button class="btn">Vote</button>
+  </div>
+
+  <!-- POLL 3 -->
+  <div class="card">
+    <div class="question">More parking spaces needed?</div>
+
+    <div class="option-row">
+      <span>Yes</span>
+      <span>60%</span>
+    </div>
+    <div class="bar"><div class="fill" style="width:60%"></div></div>
+
+    <div class="option-row">
+      <span>No</span>
+      <span>40%</span>
+    </div>
+    <div class="bar"><div class="fill" style="width:40%"></div></div>
+
+    <button class="btn">Vote</button>
+  </div>
+
+</div>
+
+</section>
+
+</body>
+</html>
